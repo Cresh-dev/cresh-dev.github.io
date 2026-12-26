@@ -1,6 +1,6 @@
 /* GENERATO da Sites/tools/sync.mjs (fonte: quartz-cresh-theme/tokens.css): non modificare a mano. */
 /* ==========================================================================
-   Token del tema "Moderno minimal" — UNICA fonte di colori e font
+   Token del tema "Tasselli" — UNICA fonte di colori e font
    per tutti i siti di cresh-dev.github.io.
    Quartz usa l'attributo [saved-theme], il sito Jekyll [data-theme]:
    i selettori coprono entrambi. sync.mjs copia questo file nel sito Jekyll.
@@ -11,10 +11,12 @@
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-code: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
 
-  --radius: 9px;
+  --radius: 24px;
+  --radius-s: 14px;
 
-  --bg: #faf9f5;
-  --surface: #f0ede4;
+  --bg: #f5f3ee;
+  --surface: #ffffff;
+  --glass: rgba(245, 243, 238, 0.78);
   --border: #dcd8cc;
   --heading: #1f1e1b;
   --text: #3d3a34;
@@ -23,41 +25,43 @@
   --accent-hover: #8f3a1e;
   --accent-soft: #fbece5;
   --on-accent: #ffffff;
-  --code-bg: #f0ede4;
+  --code-bg: #ebe6db;
   --code-text: #8f3a1e;
   --shadow: rgba(31, 30, 27, 0.08);
 }
 
 :root[saved-theme="dark"],
 :root[data-theme="dark"] {
-  --bg: #262523;
-  --surface: #302f2c;
-  --border: #4a4843;
+  --bg: #141312;
+  --surface: #242120;
+  --glass: rgba(20, 19, 18, 0.72);
+  --border: #3d3936;
   --heading: #f3f1ea;
   --text: #d9d4c7;
   --muted: #b8b4a8;
   --accent: #e08a69;
   --accent-hover: #ec9a7c;
   --accent-soft: #472d23;
-  --on-accent: #262523;
-  --code-bg: #302f2c;
+  --on-accent: #1c120e;
+  --code-bg: #302b29;
   --code-text: #ec9a7c;
   --shadow: rgba(0, 0, 0, 0.4);
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([saved-theme]):not([data-theme]) {
-    --bg: #262523;
-    --surface: #302f2c;
-    --border: #4a4843;
+    --bg: #141312;
+    --surface: #242120;
+    --glass: rgba(20, 19, 18, 0.72);
+    --border: #3d3936;
     --heading: #f3f1ea;
     --text: #d9d4c7;
     --muted: #b8b4a8;
     --accent: #e08a69;
     --accent-hover: #ec9a7c;
     --accent-soft: #472d23;
-    --on-accent: #262523;
-    --code-bg: #302f2c;
+    --on-accent: #1c120e;
+    --code-bg: #302b29;
     --code-text: #ec9a7c;
     --shadow: rgba(0, 0, 0, 0.4);
   }
