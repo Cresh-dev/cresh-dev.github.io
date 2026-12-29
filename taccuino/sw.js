@@ -1,4 +1,4 @@
-const C='p-4750c34bce',H={"data.bin": "7dfb5dd83bbc9e7e81f43505ba4d1b899acdf92b675fc886f1d8f234ed0c1535", "data2.bin": "9091370c083614e321cb959304fa276718faf0c8cb55f8162fae2d783c762c6d"};
+const C='p-1bd36405e8',H={"data.bin": "215d0dd362a6db97d4e4c1583e5066fa2bd2e3fc258620507f9bc2bd609819bc", "data2.bin": "9091370c083614e321cb959304fa276718faf0c8cb55f8162fae2d783c762c6d"};
 // Prima la copia sul telefono, poi la rete: si apre subito anche con poco segnale.
 // Una versione nuova si scarica per intero, si controlla e solo dopo prende il posto della vecchia.
 const F=['./','icona.png','data.bin','data2.bin'];
